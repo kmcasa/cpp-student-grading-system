@@ -38,3 +38,25 @@ It also provided experience working with external data files and organizing appl
 Project Status
 
 Academic coursework project. Further improvements may include expanded input validation, improved error handling, and more flexible file processing.
+
+Testing and Validation
+
+During development, I tested the application using multiple student records and different answer combinations.
+
+Test scenarios included:
+
+All correct answers.
+All incorrect answers.
+Alternating True/False answers.
+Different combinations of correct and incorrect responses.
+Blank answer positions represented by spaces.
+Invalid answer characters.
+Answer strings containing additional characters.
+
+These tests helped evaluate the application's scoring calculations, input processing, and behavior when encountering unexpected data.
+
+Testing Observations
+
+Testing revealed that the application processes the first 20 answer positions. Additional characters beyond those positions are ignored, while shorter answer strings require additional validation to prevent invalid string access.
+
+This provided an opportunity to examine input boundaries and identify areas for future improvement.
